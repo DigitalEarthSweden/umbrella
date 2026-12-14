@@ -33,7 +33,7 @@ build-slim-3130-image:
 
 # FIXME: revert the commit of this FIXME when updating to 3.13.4.
 # renovate: datasource=github-releases depName=OSGeo/gdal
-GDAL_VERSION = 3.13.3
+GDAL_VERSION = 3.13.4
 
 build-latest-release-image:
 	$(Q)$(MAKE) UPSTREAM_REPO_NAME=gdal-latest-release UPSTREAM_BRANCH=v$(GDAL_VERSION) UPSTREAM_DIRS=docker UPSTREAM_REPO="--branch v$(GDAL_VERSION) $(UPSTREAM_REPO) gdal-latest-release" gdal-latest-release
